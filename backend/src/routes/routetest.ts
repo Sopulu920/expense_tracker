@@ -5,4 +5,4 @@ const router = express.Router();
 
 router.get("/first", controltest);
 
-module.exports = router
+export default router;
